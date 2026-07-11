@@ -1,0 +1,12 @@
+PÁGINA WEB: TEMA 17 - RELACIONES FUNDAMENTALES DE LA TRIGONOMETRÍA
+
+1. Abra el archivo index.html con Google Chrome, Microsoft Edge o Firefox.
+2. Mantenga juntos index.html, styles.css, script.js y la carpeta assets.
+3. El botón "Tema oscuro / Tema claro" cambia el aspecto de toda la página.
+4. Los botones A− y A+ permiten modificar el tamaño del texto.
+5. Las imágenes de ecuaciones y la tabla pueden ampliarse al hacer clic.
+6. El punto 17.4 fue omitido de acuerdo con la indicación recibida.
+
+El sitio no necesita instalación ni conexión a Internet.
+
+Los ejercicios se muestran en una sola línea; en pantallas pequeñas se pueden desplazar horizontalmente dentro de cada tarjeta.

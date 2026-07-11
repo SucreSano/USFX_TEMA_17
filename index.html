@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tema 17: Relaciones fundamentales de la trigonometría">
+  <title>Tema 17 | Relaciones fundamentales de la trigonometría</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio del tema">
+      <img src="assets/logo-mineducacion.png" alt="Logo del Ministerio de Educación del Estado Plurinacional de Bolivia">
+      <span class="brand-text">
+        <strong>PUENTE</strong>
+        <small>Nivelación para el Futuro</small>
+      </span>
+    </a>
+
+    <button class="menu-button" id="menuButton" type="button" aria-controls="mainNav" aria-expanded="false">Menú</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Secciones del contenido">
+      <a href="#identidades">Identidades trigonométricas</a>
+      <a href="#fundamentales">Identidades fundamentales</a>
+      <a href="#relaciones">Relaciones fundamentales</a>
+      <a href="#ejercicios">Ejercicios</a>
+    </nav>
+
+    <div class="reading-tools" aria-label="Herramientas de lectura">
+      <button type="button" id="decreaseFont" title="Disminuir el tamaño del texto">A−</button>
+      <button type="button" id="increaseFont" title="Aumentar el tamaño del texto">A+</button>
+      <button class="theme-toggle" type="button" id="toggleTheme" aria-label="Activar tema oscuro">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">Tema oscuro</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="institution">U.M.R.P.S.F.X.CH.</p>
+        <span class="theme-tag">Tema 17</span>
+        <h1>RELACIONES FUNDAMENTALES DE LA TRIGONOMETRÍA</h1>
+        <p class="hero-description">Antes de responder el cuestionario revisa bien este material.</p>
+        <a class="start-link" href="#identidades">Iniciar contenido <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="unit-circle">
+          <span class="axis axis-x"></span>
+          <span class="axis axis-y"></span>
+          <span class="radius"></span>
+          <span class="point"></span>
+          <span class="angle">θ</span>
+        </div>
+        <div class="identity-chip">sen²x + cos²x = 1</div>
+      </div>
+    </section>
+
+    <article class="lesson">
+      <section class="lesson-section" id="identidades">
+        <div class="section-marker"><span>1</span></div>
+        <div class="section-content">
+          <p class="eyebrow">Concepto inicial</p>
+          <h2>Identidades Trigonométricas</h2>
+          <p>Entre las funciones trigonométricas existen diferentes relaciones, las cuales se expresan por medio de Identidades Trigonométricas.</p>
+          <p>Identidades trigonométricas son ecuaciones que involucran funciones trigonométricas y que son verdaderas para cualquier valor de los ángulos. Algunas identidades trigonométricas comunes incluyen:</p>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="fundamentales">
+        <div class="section-marker"><span>2</span></div>
+        <div class="section-content">
+          <p class="eyebrow">Fórmulas esenciales</p>
+          <h2>Identidades fundamentales</h2>
+
+          <div class="formula-group">
+            <h3>Las relaciones principales</h3>
+            <div class="formula-board">
+              <div class="formula">sen<sup>2</sup> x + cos<sup>2</sup> x = 1</div>
+              <div class="formula">sec<sup>2</sup> x = 1 + tan<sup>2</sup> x</div>
+              <div class="formula">cosec<sup>2</sup> x = 1 + cotan<sup>2</sup> x</div>
+              <div class="formula">tan x = <span class="frac"><span>1</span><span>cotan x</span></span> = <span class="frac"><span>sen x</span><span>cos x</span></span></div>
+              <div class="formula">cotan x = <span class="frac"><span>1</span><span>tan x</span></span> = <span class="frac"><span>cos x</span><span>sen x</span></span></div>
+              <div class="formula">sen x · cosec x = 1</div>
+              <div class="formula">cos x · sec x = 1</div>
+              <div class="formula">tan x · cotan x = 1</div>
+            </div>
+          </div>
+
+          <div class="reciprocal-card">
+            <h3>Identidades Recíprocas</h3>
+            <ol>
+              <li>csc θ = <span class="frac"><span>1</span><span>sen θ</span></span></li>
+              <li>sec θ = <span class="frac"><span>1</span><span>cos θ</span></span></li>
+              <li>cot θ = <span class="frac"><span>1</span><span>tan θ</span></span></li>
+            </ol>
+          </div>
+
+          <div class="formula-group">
+            <h3>Funciones de la suma y diferencia</h3>
+            <div class="formula-list">
+              <div class="formula">sen (α ± β) = sen α · cos β ± cos α · sen β</div>
+              <div class="formula">cos (α ± β) = cos α · cos β ∓ sen α · sen β</div>
+              <div class="formula">tan (α ± β) = <span class="frac"><span>tan α ± tan β</span><span>1 ∓ tan α · tan β</span></span></div>
+              <div class="formula">cotan (α ± β) = <span class="frac"><span>cotan α · cotan β ∓ 1</span><span>cotan α ± cotan β</span></span></div>
+            </div>
+          </div>
+
+          <div class="formula-group">
+            <h3>Función del duplo</h3>
+            <div class="formula-list compact-formulas">
+              <div class="formula">sen 2θ = 2 sen θ · cos θ</div>
+              <div class="formula">cos 2θ = cos<sup>2</sup> θ − sen<sup>2</sup> θ</div>
+              <div class="formula">tan 2θ = <span class="frac"><span>2 tan θ</span><span>1 − tan<sup>2</sup> θ</span></span></div>
+            </div>
+          </div>
+
+          <p>Estos son solo algunos de los conceptos básicos de la trigonometría. El campo es amplio y tiene muchas aplicaciones prácticas en diversas áreas de la ciencia y la tecnología.</p>
+
+          <h3 class="examples-heading">Ejemplos</h3>
+          <div class="image-grid demonstrations">
+            <figure class="source-image zoomable" tabindex="0">
+              <img src="assets/ejemplo-demostracion-1.png" alt="Ejemplo 1: demostración de una identidad trigonométrica">
+              <figcaption>Ejemplo 1: demostración</figcaption>
+            </figure>
+            <figure class="source-image zoomable" tabindex="0">
+              <img src="assets/ejemplo-demostracion-2.png" alt="Ejemplo 2: demostración de una identidad trigonométrica">
+              <figcaption>Ejemplo 2: demostración</figcaption>
+            </figure>
+            <figure class="source-image zoomable wide-card" tabindex="0">
+              <img src="assets/ejemplo-demostracion-3.png" alt="Ejemplo 3: demostración de una identidad trigonométrica">
+              <figcaption>Ejemplo 3: demostración</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="relaciones">
+        <div class="section-marker"><span>3</span></div>
+        <div class="section-content">
+          <p class="eyebrow">Tabla de equivalencias</p>
+          <h2>Relaciones fundamentales de la trigonometría</h2>
+          <figure class="source-image table-image zoomable" tabindex="0">
+            <img src="assets/tabla-relaciones-fundamentales.png" alt="Tabla de relaciones fundamentales entre seno, coseno, tangente, cotangente, secante y cosecante">
+            <figcaption>Relaciones entre sen x, cos x, tan x, cot x, sec x y csc x.</figcaption>
+          </figure>
+
+          <h3 class="examples-heading">Ejemplos</h3>
+          <div class="image-grid reduction-examples">
+            <figure class="source-image zoomable" tabindex="0">
+              <img src="assets/ejemplo-reduccion-k.png" alt="Ejemplo 1 de reducción de una expresión trigonométrica">
+              <figcaption>Reducción de K</figcaption>
+            </figure>
+            <figure class="source-image zoomable" tabindex="0">
+              <img src="assets/ejemplo-reduccion-e.png" alt="Ejemplo 2 de reducción de una expresión trigonométrica">
+              <figcaption>Reducción de E</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section" id="ejercicios">
+        <div class="section-marker"><span>4</span></div>
+        <div class="section-content">
+          <p class="eyebrow">Práctica</p>
+          <h2>Ejercicios</h2>
+          <ol class="exercise-list">
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">(tan x + 1) cos x − sen x = cos x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">(csc x − sen x) sen x = cos<sup>2</sup> x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation"><span class="frac"><span>cos<sup>2</sup> x</span><span>1 − sen x</span></span> = 1 + sen x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation"><span class="frac"><span>sen<sup>2</sup> x</span><span>1 + cos x</span></span> = 1 − cos x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation"><span class="frac"><span>sen<sup>2</sup> x − cos<sup>2</sup> x</span><span>sen x + cos x</span></span> = sen x − cos x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">sen<sup>4</sup> x − cos<sup>4</sup> x = sen<sup>2</sup> x − cos<sup>2</sup> x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">El valor de la expresión trigonométrica</span><span class="inline-equation">Cos<sup>2</sup> 3α + Sen<sup>2</sup> 3α</span><span class="exercise-prompt">es:</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">(sen x + cos x)<sup>2</sup> + (sen x − cos x)<sup>2</sup> = 2</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">(tan x + cot x)<sup>2</sup> − (tan x − cot x)<sup>2</sup> = 4</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">tan x + cot x = sec x · csc x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">sec<sup>2</sup> x + csc<sup>2</sup> x = sec<sup>2</sup> x · csc<sup>2</sup> x</span></span></li>
+            <li><span class="exercise-content"><span class="exercise-prompt">Demostrar que:</span><span class="inline-equation">tan x (1 − cot<sup>2</sup> x) + cot x (1 − tan<sup>2</sup> x) = 0</span></span></li>
+          </ol>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Volver arriba">↑</button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar imagen ampliada">×</button>
+    <img id="lightboxImage" alt="">
+  </div>
+
+  <footer>
+    <p>YA ESTAS LISTO, AHORA PUEDES VOLVER AL FORMULARIO A RESOLVERLO...</p>
+  </footer>
+</body>
+</html>
